@@ -1,0 +1,5 @@
+# Extensions applied by the CA when it signs a server certificate.
+# The SAN list is copied from the CSR by sign script (copy_extensions).
+basicConstraints = CA:FALSE
+keyUsage         = critical, digitalSignature, keyEncipherment
+extendedKeyUsage = serverAuth

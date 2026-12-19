@@ -1,0 +1,10 @@
+# NEVER commit private keys, CA material or generated certificates
+*.key
+*.pem
+*.csr
+*.crt
+*.srl
+*.pfx
+*.p12
+ca/
+server/

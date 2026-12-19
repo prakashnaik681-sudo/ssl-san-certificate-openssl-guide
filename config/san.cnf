@@ -1,0 +1,25 @@
+# OpenSSL config for a SAN (multi-domain) certificate request.
+# Edit the [dn] and [alt_names] sections, then run scripts/02-create-san-csr.sh
+[req]
+default_bits       = 2048
+prompt             = no
+default_md         = sha256
+distinguished_name = dn
+req_extensions     = req_ext
+
+[dn]
+C  = IN
+ST = Telangana
+L  = Hyderabad
+O  = Example Company
+OU = IT
+CN = www.example.com
+
+[req_ext]
+subjectAltName = @alt_names
+
+[alt_names]
+DNS.1 = www.example.com
+DNS.2 = example.com
+DNS.3 = mail.example.com
+# IP.1 = 192.168.1.10
